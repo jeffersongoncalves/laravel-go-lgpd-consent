@@ -2,6 +2,10 @@
 
 # Laravel Go LGPD Consent
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-lgpd-consent?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-consent/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-lgpd-consent/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-lgpd-consent/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-lgpd-consent?style=flat-square)](LICENSE.md)
+
 LGPD consent (art. 7, I and art. 8) for [Laravel for Go](https://go.laravel.com): a `POST lgpd/consent` endpoint for cookie banners that records a user's or a visitor's choice in the append-only ledger of [laravel-go-privacy](https://github.com/jeffersongoncalves/laravel-go-privacy), the LGPD `marketing` purpose, and claiming a visitor's choices when they log in.
 
 Go port of [jeffersongoncalves/laravel-lgpd-consent](https://github.com/jeffersongoncalves/laravel-lgpd-consent).
